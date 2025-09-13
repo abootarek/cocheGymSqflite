@@ -1,0 +1,40 @@
+name: fitness_time
+description: "FitnessTime App for managing subscriptions."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.2
+
+dependencies:
+  build_runner: ^2.4.15
+  cached_network_image: ^3.4.1
+  cupertino_icons: ^1.0.8
+  flutter:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.4
+  flutter_screenutil: ^5.9.3
+  json_serializable: ^6.9.3
+  lottie: ^3.3.1
+  open_file: ^3.3.2
+  path: ^1.9.0
+  path_provider: ^2.1.2
+  pdf: ^3.10.7
+  sqflite: ^2.4.1
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/lottie/
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/image.jpg"
